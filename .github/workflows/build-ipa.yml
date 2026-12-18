@@ -1,4 +1,3 @@
-
 name: Build BitChord IPA
 
 on:
@@ -12,11 +11,8 @@ permissions:
 
 jobs:
   build:
-    runs-on: xcode-27
+    runs-on: macos-latest
     timeout-minutes: 120
-
-    env:
-      DEVELOPER_DIR: /Applications/Xcode_27.0.app/Contents/Developer
 
     steps:
       - name: Checkout source
